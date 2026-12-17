@@ -18,7 +18,16 @@ Team: Arun Kumar Rajakumar and Nikita Sharma Gyawali.
 | Presentation | [AskYourData_Presentation.pptx](docs/AskYourData_Presentation.pptx) | [AskYourData_Presentation.pdf](docs/AskYourData_Presentation.pdf) |
 | AWS deployment notes | [AskYourData_AWS_Deployment.txt](docs/AskYourData_AWS_Deployment.txt) | |
 
-![Screenshot of the app](docs/screenshot.png)
+## Screenshots
+
+| | |
+|---|---|
+| ![Choose a data source](docs/screenshots/1-choose-data-source.png) | ![Column mapping](docs/screenshots/2-column-mapping.png) |
+| 1. Choose how to bring in your data | 2. Check how the bakery file's columns were read |
+| ![Upload result](docs/screenshots/3-upload-result.png) | ![Top bakery products](docs/screenshots/4-bakery-top-products.png) |
+| 3. 15,610 bakery orders loaded | 4. Top 8 bakery products by units sold |
+| ![Olist orders by month](docs/screenshots/5-olist-orders-by-month.png) | ![Delete request refused](docs/screenshots/6-delete-request-refused.png) |
+| 5. Olist demo store: orders per month in 2018 | 6. A request to delete reviews is refused |
 
 ## How it works
 
