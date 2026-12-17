@@ -118,17 +118,71 @@ flowchart LR
 - The full Olist data is not included. Download it from
   [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) into `data/olist`.
 
-## Folders
+## Folder structure
 
-| Folder | What is in it |
-|---|---|
-| `backend/askyourdata/` | The application: prompt building, model calls, SQL guard, query runner, file uploads, Square sync |
-| `frontend/` | The web page |
-| `db/` | Table definitions, database users and the Olist loading script |
-| `infra/` | AWS SAM template and deploy / teardown scripts |
-| `eval/` | Accuracy, security and cost scripts, test questions and results |
-| `tests/` | 71 automated tests |
-| `docs/` | Paper, presentation and deployment notes |
+```
+askyourdata/
+├── README.md                  this file
+├── requirements-dev.txt       Python packages for running and testing
+├── run_local.sh               starts the app on your computer
+├── backend/
+│   ├── requirements.txt       packages the app needs (also used for AWS Lambda)
+│   ├── local_server.py        local web server (no AWS needed)
+│   └── askyourdata/
+│       ├── app.py             web API: setup, upload, ask, Square connect
+│       ├── handler.py         AWS Lambda entry points (questions and nightly sync)
+│       ├── config.py          settings and the 5 prompt setups
+│       ├── prompts.py         builds the prompt sent to the model
+│       ├── schema_context.py  reads table and column details from the database
+│       ├── llm.py             model clients (Anthropic API, Bedrock, OpenAI-compatible)
+│       ├── guard.py           SQL guard: allows only one read-only SELECT
+│       ├── executor.py        runs the query read-only with a timeout and row limit
+│       ├── pipeline.py        question -> SQL -> checks -> result, with retries
+│       ├── charts.py          picks a line, bar or single-number chart
+│       ├── uploads.py         reads CSV and Excel files
+│       ├── standard.py        maps any source into the four standard tables
+│       ├── square.py          Square connection and nightly sync
+│       ├── examples.jsonl     example questions with SQL (Olist)
+│       └── std_examples.jsonl example questions with SQL (standard tables)
+├── frontend/
+│   ├── index.html             the whole web page
+│   ├── config.js              API address (filled in by the deploy script)
+│   └── vendor/                Chart.js and its license
+├── db/
+│   ├── schema.sql             Olist tables, keys and column descriptions
+│   ├── std.sql                the four standard business tables
+│   ├── internal.sql           protected test data used by the security test
+│   ├── indexes.sql            indexes
+│   ├── setup_db.py            creates the database, users and loads Olist
+│   ├── make_synthetic_olist.py  makes small fake Olist files
+│   └── find_local_db.sh       finds a local PostgreSQL install
+├── infra/
+│   ├── template.yaml          AWS SAM template (S3, API Gateway, Lambda, RDS, EventBridge)
+│   ├── deploy.sh              builds and deploys to AWS
+│   └── teardown.sh            deletes the AWS stack
+├── eval/
+│   ├── questions.jsonl        100 test questions with reference SQL
+│   ├── adversarial.jsonl      30 attacks
+│   ├── run_eval.py            accuracy, speed and cost test
+│   ├── run_safety.py          security test
+│   ├── cost_model.py          monthly cost estimate
+│   ├── pricing.json           prices used by the cost estimate
+│   ├── common.py              shared code, including how results are compared
+│   ├── run_bird.py            optional BIRD test (not in the paper)
+│   ├── explain_analysis.py    optional query plan test (not in the paper)
+│   └── results/               the result logs used in the paper
+├── tests/                     71 automated tests (pytest)
+├── scripts/
+│   └── seed_square_sandbox.py adds test sales to a Square test account
+├── data/
+│   ├── samples/               bakery sales file for the demo, and the script that made it
+│   └── synthetic/             small fake Olist files
+└── docs/
+    ├── AskYourData_Final_Paper.docx / .pdf
+    ├── AskYourData_Presentation.pptx / .pdf
+    ├── AskYourData_AWS_Deployment.txt
+    └── screenshots/           app screenshots used in this README
+```
 
 ## Run it on your computer
 
