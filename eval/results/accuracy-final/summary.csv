@@ -1,0 +1,6 @@
+config,n,strict_easy,strict_easy_sd,lenient_easy,lenient_easy_sd,strict_medium,strict_medium_sd,lenient_medium,lenient_medium_sd,strict_hard,strict_hard_sd,lenient_hard,lenient_hard_sd,strict_all,strict_all_sd,lenient_all,lenient_all_sd,status_ok_pct,blocked_or_error_pct,self_corrected_pct,latency_p50_ms,latency_p95_ms,llm_ms_mean,db_ms_mean,explain_ms_mean,tokens_in_mean,tokens_out_mean,cost_per_question_usd
+schema_only,300,93.3,1.6,97.1,0.0,70.0,5.0,85.8,7.6,33.3,2.3,45.3,2.3,69.0,2.0,79.7,3.2,89.0,11.0,0,1338,3497,1640,47.3,0,1539,329,0.000319
+schema_plus,300,91.4,2.9,95.2,1.6,55.0,2.5,75.0,2.5,21.3,2.3,36.0,4.0,59.3,0.6,72.3,0.6,86.3,13.7,0,1747,3612,1846,46.1,0,4012,374,0.000588
+few_shot,300,96.2,1.6,100,0.0,66.7,3.8,89.2,1.4,28.0,4.0,53.3,2.3,67.3,0.6,84.0,0.0,91.3,8.7,0,1027,3530,1420,52.0,0,4550,272,0.000591
+self_correct,300,97.1,0.0,100,0.0,70.0,2.5,92.5,0.0,36.0,4.0,62.7,2.3,71.0,2.0,87.7,0.6,95.0,5.0,9.7,1051,9932,1934,58.7,0,5334,390,0.000729
+raw_schema,300,92.4,1.6,96.2,1.6,65.0,5.0,82.5,4.3,18.7,6.1,26.7,8.3,63.0,3.0,73.3,3.5,83.0,17.0,0,1745,3599,1908,53.7,0,1104,393,0.000307

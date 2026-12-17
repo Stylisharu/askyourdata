@@ -1,0 +1,403 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  AskYourData - text-to-SQL assistant for small businesses.
+  S3 static site -> API Gateway (HTTP API) -> Lambda -> Amazon Bedrock + RDS for PostgreSQL (read-only role).
+
+Parameters:
+  DBMasterPassword:
+    Type: String
+    NoEcho: true
+    MinLength: 12
+    Description: Master password for the RDS instance (used only by db/setup_db.py)
+  AppReadonlyPassword:
+    Type: String
+    NoEcho: true
+    MinLength: 12
+    Description: Password of the least-privilege app_readonly role the Lambda uses
+  AppUploaderPassword:
+    Type: String
+    NoEcho: true
+    MinLength: 12
+    Description: Password of the app_uploader role (may only create tables in the uploads schema)
+  AdminCidr:
+    Type: String
+    Description: Your public IP as a /32 (e.g. 203.0.113.7/32), allowed to reach Postgres to load data
+  LlmProvider:
+    Type: String
+    Default: bedrock
+    AllowedValues: [bedrock, anthropic]
+    Description: >
+      bedrock = Lambda stays in the private VPC and reaches Claude through a Bedrock VPC endpoint.
+      anthropic = Lambda runs outside the VPC (internet access) and calls the Anthropic API; the database
+      then accepts SSL connections from anywhere, protected by its password (use when Bedrock is unavailable).
+  LlmModelId:
+    Type: String
+    Description: Bedrock model id / inference profile id, or an Anthropic API model name (e.g. claude-haiku-5-5)
+  AnthropicApiKey:
+    Type: String
+    NoEcho: true
+    Default: ""
+    Description: Only for LlmProvider=anthropic
+  LambdaRoleArn:
+    Type: String
+    Default: ""
+    Description: Existing role for the Lambda (AWS Academy Learner Lab - the LabRole ARN). Empty = create one.
+  LlmPriceInPerMTok:
+    Type: String
+    Default: "0"
+  LlmPriceOutPerMTok:
+    Type: String
+    Default: "0"
+  DBInstanceClass:
+    Type: String
+    Default: db.t4g.micro
+  DBStorageType:
+    Type: String
+    Default: gp3
+    AllowedValues: [gp2, gp3]
+    Description: gp3 normally; AWS Academy Learner Lab allows gp2 only
+  PostgresVersion:
+    Type: String
+    Default: "16.13"
+    Description: RDS PostgreSQL engine version available in your region (aws rds describe-db-engine-versions --engine postgres)
+  ReferenceDate:
+    Type: String
+    Default: "2018-09-01"
+    Description: '"Today" for relative-date questions (the Olist data ends in 2018)'
+  TokenKey:
+    Type: String
+    NoEcho: true
+    MinLength: 16
+    Description: Secret used to encrypt connected tools' access tokens in the database (pgcrypto)
+  SquareEnv:
+    Type: String
+    Default: sandbox
+    AllowedValues: [sandbox, production]
+  SquareAppId:
+    Type: String
+    Default: ""
+    Description: Square application ID (Developer Console > OAuth). Empty = Connect Square hidden.
+  SquareAppSecret:
+    Type: String
+    NoEcho: true
+    Default: ""
+  SquareRedirectUrl:
+    Type: String
+    Default: ""
+    Description: >
+      https://<ApiUrl>/connect/square/callback - known after the first deploy; register the same URL in the
+      Square Developer Console, then deploy again with it. Square needs internet access from Lambda,
+      so use LlmProvider=anthropic (Lambda outside the VPC) for connected tools.
+
+Conditions:
+  HasRole: !Not [!Equals [!Ref LambdaRoleArn, ""]]
+  CreateRole: !Equals [!Ref LambdaRoleArn, ""]
+  UseBedrock: !Equals [!Ref LlmProvider, bedrock]
+  UseAnthropic: !Equals [!Ref LlmProvider, anthropic]
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Architectures: [x86_64]
+    MemorySize: 512
+    Timeout: 29
+
+Resources:
+  Vpc:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: 10.30.0.0/16
+      EnableDnsSupport: true
+      EnableDnsHostnames: true
+      Tags: [{Key: Name, Value: askyourdata}]
+  InternetGateway:
+    Type: AWS::EC2::InternetGateway
+  GatewayAttachment:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties: {VpcId: !Ref Vpc, InternetGatewayId: !Ref InternetGateway}
+  SubnetA:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.30.1.0/24
+      AvailabilityZone: !Select [0, !GetAZs ""]
+  SubnetB:
+    Type: AWS::EC2::Subnet
+    Properties:
+      VpcId: !Ref Vpc
+      CidrBlock: 10.30.2.0/24
+      AvailabilityZone: !Select [1, !GetAZs ""]
+  RouteTable:
+    Type: AWS::EC2::RouteTable
+    Properties: {VpcId: !Ref Vpc}
+  DefaultRoute:
+    Type: AWS::EC2::Route
+    DependsOn: GatewayAttachment
+    Properties: {RouteTableId: !Ref RouteTable, DestinationCidrBlock: 0.0.0.0/0, GatewayId: !Ref InternetGateway}
+  SubnetARoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: {SubnetId: !Ref SubnetA, RouteTableId: !Ref RouteTable}
+  SubnetBRoutes:
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties: {SubnetId: !Ref SubnetB, RouteTableId: !Ref RouteTable}
+
+  LambdaSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: AskYourData Lambda
+      VpcId: !Ref Vpc
+  DbSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Properties:
+      GroupDescription: AskYourData Postgres - Lambda and the admin IP only
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - {IpProtocol: tcp, FromPort: 5432, ToPort: 5432, SourceSecurityGroupId: !Ref LambdaSecurityGroup}
+        - {IpProtocol: tcp, FromPort: 5432, ToPort: 5432, CidrIp: !Ref AdminCidr}
+  DbPublicIngress:
+    Type: AWS::EC2::SecurityGroupIngress
+    Condition: UseAnthropic
+    Properties:
+      GroupId: !Ref DbSecurityGroup
+      IpProtocol: tcp
+      FromPort: 5432
+      ToPort: 5432
+      CidrIp: 0.0.0.0/0
+  EndpointSecurityGroup:
+    Type: AWS::EC2::SecurityGroup
+    Condition: UseBedrock
+    Properties:
+      GroupDescription: Bedrock runtime VPC endpoint
+      VpcId: !Ref Vpc
+      SecurityGroupIngress:
+        - {IpProtocol: tcp, FromPort: 443, ToPort: 443, SourceSecurityGroupId: !Ref LambdaSecurityGroup}
+  BedrockEndpoint:
+    Type: AWS::EC2::VPCEndpoint
+    Condition: UseBedrock
+    Properties:
+      VpcId: !Ref Vpc
+      VpcEndpointType: Interface
+      ServiceName: !Sub com.amazonaws.${AWS::Region}.bedrock-runtime
+      PrivateDnsEnabled: true
+      SubnetIds: [!Ref SubnetA, !Ref SubnetB]
+      SecurityGroupIds: [!Ref EndpointSecurityGroup]
+
+  DbSubnetGroup:
+    Type: AWS::RDS::DBSubnetGroup
+    Properties:
+      DBSubnetGroupDescription: AskYourData
+      SubnetIds: [!Ref SubnetA, !Ref SubnetB]
+  Database:
+    Type: AWS::RDS::DBInstance
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      Engine: postgres
+      EngineVersion: !Ref PostgresVersion
+      DBInstanceClass: !Ref DBInstanceClass
+      AllocatedStorage: "20"
+      StorageType: !Ref DBStorageType
+      StorageEncrypted: true
+      DBName: askyourdata
+      MasterUsername: postgres
+      MasterUserPassword: !Ref DBMasterPassword
+      PubliclyAccessible: true
+      DBSubnetGroupName: !Ref DbSubnetGroup
+      VPCSecurityGroups: [!Ref DbSecurityGroup]
+      BackupRetentionPeriod: 1
+      MultiAZ: false
+      DeletionProtection: false
+      EnablePerformanceInsights: false
+
+  HttpApi:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      CorsConfiguration:
+        AllowOrigins: ["*"]
+        AllowMethods: [GET, POST, OPTIONS]
+        AllowHeaders: [content-type]
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 10
+        ThrottlingRateLimit: 5
+
+  LambdaRole:
+    Type: AWS::IAM::Role
+    Condition: CreateRole
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - {Effect: Allow, Principal: {Service: lambda.amazonaws.com}, Action: sts:AssumeRole}
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaVPCAccessExecutionRole
+      Policies:
+        - PolicyName: bedrock-invoke
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [bedrock:InvokeModel, bedrock:InvokeModelWithResponseStream]
+                Resource: "*"
+
+  AskFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../build/lambda
+      Handler: askyourdata.handler.lambda_handler
+      Role: !If [HasRole, !Ref LambdaRoleArn, !GetAtt LambdaRole.Arn]
+      VpcConfig: !If
+        - UseBedrock
+        - SecurityGroupIds: [!Ref LambdaSecurityGroup]
+          SubnetIds: [!Ref SubnetA, !Ref SubnetB]
+        - !Ref AWS::NoValue
+      Environment:
+        Variables:
+          LLM_PROVIDER: !Ref LlmProvider
+          LLM_MODEL: !Ref LlmModelId
+          ANTHROPIC_API_KEY: !Ref AnthropicApiKey
+          LLM_PRICE_IN_PER_MTOK: !Ref LlmPriceInPerMTok
+          LLM_PRICE_OUT_PER_MTOK: !Ref LlmPriceOutPerMTok
+          DB_HOST: !GetAtt Database.Endpoint.Address
+          DB_PORT: !GetAtt Database.Endpoint.Port
+          DB_NAME: askyourdata
+          DB_USER: app_readonly
+          DB_PASSWORD: !Ref AppReadonlyPassword
+          DB_UPLOAD_USER: app_uploader
+          DB_UPLOAD_PASSWORD: !Ref AppUploaderPassword
+          DB_SSLMODE: require
+          DEFAULT_CONFIG: self_correct
+          REFERENCE_DATE: !Ref ReferenceDate
+          STATEMENT_TIMEOUT_MS: "5000"
+          TOKEN_KEY: !Ref TokenKey
+          SQUARE_ENV: !Ref SquareEnv
+          SQUARE_APP_ID: !Ref SquareAppId
+          SQUARE_APP_SECRET: !Ref SquareAppSecret
+          SQUARE_REDIRECT_URL: !Ref SquareRedirectUrl
+          APP_URL: !GetAtt WebsiteBucket.WebsiteURL
+      Events:
+        Ask:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /ask}
+        Meta:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /meta}
+        Health:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /health}
+        Sql:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /sql}
+        Schema:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /schema}
+        Upload:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /upload}
+        UploadDelete:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /upload/delete}
+        WorkspaceGet:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /workspace}
+        WorkspaceSet:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /workspace}
+        UploadPreview:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /upload/preview}
+        UploadConfirm:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /upload/confirm}
+        Sources:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /sources}
+        SourcesRemove:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /sources/remove}
+        SyncNow:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: POST, Path: /sync}
+        Template:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: "/template/{kind}"}
+        ConnectSquare:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /connect/square}
+        ConnectSquareCallback:
+          Type: HttpApi
+          Properties: {ApiId: !Ref HttpApi, Method: GET, Path: /connect/square/callback}
+
+  SyncFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      CodeUri: ../build/lambda
+      Handler: askyourdata.handler.scheduled_handler
+      Timeout: 900
+      Role: !If [HasRole, !Ref LambdaRoleArn, !GetAtt LambdaRole.Arn]
+      VpcConfig: !If
+        - UseBedrock
+        - SecurityGroupIds: [!Ref LambdaSecurityGroup]
+          SubnetIds: [!Ref SubnetA, !Ref SubnetB]
+        - !Ref AWS::NoValue
+      Environment:
+        Variables:
+          DB_HOST: !GetAtt Database.Endpoint.Address
+          DB_PORT: !GetAtt Database.Endpoint.Port
+          DB_NAME: askyourdata
+          DB_USER: app_readonly
+          DB_PASSWORD: !Ref AppReadonlyPassword
+          DB_UPLOAD_USER: app_uploader
+          DB_UPLOAD_PASSWORD: !Ref AppUploaderPassword
+          DB_SSLMODE: require
+          TOKEN_KEY: !Ref TokenKey
+          SQUARE_ENV: !Ref SquareEnv
+          SQUARE_APP_ID: !Ref SquareAppId
+          SQUARE_APP_SECRET: !Ref SquareAppSecret
+          LLM_PROVIDER: !Ref LlmProvider
+      Events:
+        Nightly:
+          Type: Schedule
+          Properties:
+            Schedule: cron(0 7 * * ? *)
+            Description: AskYourData nightly sync of connected tools
+
+  AskFunctionLogs:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${AskFunction}
+      RetentionInDays: 14
+
+  WebsiteBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      WebsiteConfiguration: {IndexDocument: index.html}
+      OwnershipControls:
+        Rules: [{ObjectOwnership: BucketOwnerEnforced}]
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        IgnorePublicAcls: true
+        BlockPublicPolicy: false
+        RestrictPublicBuckets: false
+  WebsiteBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref WebsiteBucket
+      PolicyDocument:
+        Statement:
+          - Effect: Allow
+            Principal: "*"
+            Action: s3:GetObject
+            Resource: !Sub ${WebsiteBucket.Arn}/*
+
+Outputs:
+  ApiUrl:
+    Value: !Sub https://${HttpApi}.execute-api.${AWS::Region}.amazonaws.com
+  WebsiteUrl:
+    Value: !GetAtt WebsiteBucket.WebsiteURL
+  WebsiteBucketName:
+    Value: !Ref WebsiteBucket
+  DbEndpoint:
+    Value: !GetAtt Database.Endpoint.Address
+  FunctionName:
+    Value: !Ref AskFunction

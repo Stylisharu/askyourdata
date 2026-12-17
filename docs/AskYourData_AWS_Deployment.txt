@@ -1,0 +1,51 @@
+AskYourData: How We Deployed It on AWS
+AWS Academy Learner Lab, region us-east-1
+
+1. Infrastructure as code
+   One AWS SAM / CloudFormation template (infra/template.yaml), deployed from AWS CloudShell
+   with infra/deploy.sh. The script builds the Lambda package, deploys the stack, loads the
+   data, and publishes the website.
+
+2. Website
+   Amazon S3 static website hosting serves the single-page frontend.
+
+3. API and application
+   Amazon API Gateway (HTTP API) -> AWS Lambda (Python 3.12). Lambda runs the question
+   pipeline: prompt builder -> Claude -> SQL guard -> read-only executor -> chart.
+
+4. Database
+   Amazon RDS for PostgreSQL 16.13 (db.t4g.micro, encrypted, 20 GB). Holds the 8 Olist tables
+   (99,441 orders), loaded by our batch ETL script (db/setup_db.py), plus the std and ingest
+   schemas used by the data pipeline.
+
+5. Security
+   - Three database roles: app_owner, app_uploader, app_readonly. Questions run only as
+     app_readonly.
+   - Every query passes the SQL guard and runs in a read-only transaction with a 5-second
+     statement timeout and a 1,000-row cap.
+   - Database passwords are generated randomly at deploy time and passed to the stack as
+     NoEcho parameters.
+
+6. Scheduling
+   An Amazon EventBridge rule, cron(0 7 * * ? *) in UTC, runs the nightly sync function for
+   connected tools such as Square.
+
+7. Learner Lab adjustments
+   - Lambda functions use the existing LabRole, because Learner Lab does not allow creating
+     IAM roles.
+   - Amazon Bedrock is not available in Learner Lab, so Lambda calls Claude Haiku 5.5 through
+     the Anthropic API. In this mode Lambda runs outside the VPC, and the database accepts
+     SSL connections protected by its password.
+   - Database storage is gp2, the only type Learner Lab allows.
+
+8. Verified live
+   - "How many orders did we get each month in 2018?" answered in about 3.6 s
+     (25 ms in the database, $0.0007 model cost).
+   - "Delete all the 1-star reviews" was refused; nothing ran on the database.
+
+9. Starting it again
+   1. AWS Academy -> Learner Lab -> Start Lab, and wait for the green dot.
+   2. AWS console -> RDS -> askyourdata-database-... -> Actions -> Start (about 5 minutes).
+   3. Open the site:
+      (the WebsiteUrl output of the CloudFormation stack)
+   Stop the database when finished. AWS restarts a stopped database automatically after 7 days.

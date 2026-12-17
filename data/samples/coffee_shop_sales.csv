@@ -1,0 +1,716 @@
+Order #,Date,Store,Category,Item,Qty,Unit Price,Total ($),Payment,Loyalty Member?
+5001,01/02/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5002,01/02/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Mobile,yes
+5003,01/02/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,yes
+5004,01/02/2025,Hoboken,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5005,01/03/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,yes
+5006,01/03/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,yes
+5007,01/04/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Mobile,no
+5008,01/04/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5009,01/04/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Mobile,no
+5010,01/04/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Cash,no
+5011,01/04/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5012,01/04/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5013,01/05/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,yes
+5014,01/05/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Cash,yes
+5015,01/05/2025,Jersey City,Coffee,Espresso,2,$3.25,$6.50,Card,yes
+5016,01/05/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Cash,yes
+5017,01/05/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5018,01/05/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Cash,yes
+5019,01/06/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Card,yes
+5020,01/06/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,yes
+5021,01/06/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Cash,yes
+5022,01/06/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5023,01/06/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5024,01/07/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5025,01/07/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Mobile,yes
+5026,01/07/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5027,01/07/2025,Hoboken,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Mobile,no
+5028,01/07/2025,Hoboken,Coffee,Latte,2,$4.75,$9.50,Mobile,no
+5029,01/08/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Cash,yes
+5030,01/08/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5031,01/08/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5032,01/08/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5033,01/08/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Card,no
+5034,01/09/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Cash,no
+5035,01/09/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5036,01/09/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5037,01/09/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Mobile,no
+5038,01/09/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5039,01/10/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5040,01/10/2025,Jersey City,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5041,01/10/2025,Hoboken,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,no
+5042,01/10/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5043,01/11/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Mobile,no
+5044,01/11/2025,Hoboken,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5045,01/11/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5046,01/11/2025,Hoboken,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Cash,no
+5047,01/12/2025,Newark,Coffee,Espresso,3,$3.25,$9.75,Cash,no
+5048,01/12/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Cash,no
+5049,01/12/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Cash,no
+5050,01/12/2025,Newark,Coffee,Espresso,3,$3.25,$9.75,Card,yes
+5051,01/12/2025,Hoboken,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5052,01/12/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,yes
+5053,01/13/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Card,no
+5054,01/13/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5055,01/13/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5056,01/14/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,yes
+5057,01/14/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Mobile,no
+5058,01/14/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Mobile,no
+5059,01/14/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5060,01/15/2025,Newark,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,yes
+5061,01/15/2025,Jersey City,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5062,01/15/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5063,01/15/2025,Jersey City,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5064,01/15/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5065,01/16/2025,Hoboken,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Mobile,no
+5066,01/16/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5067,01/16/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Cash,yes
+5068,01/16/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5069,01/16/2025,Jersey City,Coffee,Cold Brew,3,$4.95,$14.85,Card,yes
+5070,01/17/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5071,01/17/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5072,01/17/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Cash,yes
+5073,01/18/2025,Newark,Coffee,Espresso,3,$3.25,$9.75,Card,no
+5074,01/18/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,no
+5075,01/18/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5076,01/18/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5077,01/18/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Cash,no
+5078,01/18/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Mobile,no
+5079,01/19/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5080,01/19/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5081,01/19/2025,Hoboken,Coffee,Espresso,2,$3.25,$6.50,Card,yes
+5082,01/19/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Mobile,no
+5083,01/19/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Mobile,no
+5084,01/19/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5085,01/20/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5086,01/20/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5087,01/20/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Mobile,no
+5088,01/20/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Cash,yes
+5089,01/21/2025,Hoboken,Sandwiches,Turkey Club,2,$9.25,$18.50,Cash,no
+5090,01/21/2025,Newark,Tea,Green Tea,3,$3.10,$9.30,Card,yes
+5091,01/21/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5092,01/21/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Card,no
+5093,01/21/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5094,01/22/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5095,01/22/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5096,01/22/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5097,01/22/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Card,yes
+5098,01/23/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5099,01/23/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,yes
+5100,01/24/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5101,01/24/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Mobile,no
+5102,01/25/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Mobile,no
+5103,01/25/2025,Hoboken,Coffee,Latte,3,$4.75,$14.25,Cash,no
+5104,01/25/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Mobile,no
+5105,01/25/2025,Jersey City,Coffee,Latte,3,$4.75,$14.25,Card,yes
+5106,01/25/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Card,no
+5107,01/25/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5108,01/26/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5109,01/26/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Mobile,yes
+5110,01/26/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5111,01/26/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Cash,no
+5112,01/26/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5113,01/27/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,no
+5114,01/27/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5115,01/27/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5116,01/28/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Cash,no
+5117,01/28/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,no
+5118,01/28/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Mobile,no
+5119,01/28/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5120,01/28/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5121,01/29/2025,Jersey City,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,no
+5122,01/29/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Cash,no
+5123,01/29/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Cash,no
+5124,01/30/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5125,01/30/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Cash,yes
+5126,01/30/2025,Newark,Tea,Chai Latte,3,$4.50,$13.50,Card,yes
+5127,01/31/2025,Hoboken,Pastries,Blueberry Muffin,2,$3.40,$6.80,Mobile,yes
+5128,01/31/2025,Hoboken,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5129,02/01/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Cash,no
+5130,02/01/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Cash,no
+5131,02/01/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,yes
+5132,02/01/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5133,02/01/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Mobile,yes
+5134,02/01/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,yes
+5135,02/02/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Cash,no
+5136,02/02/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5137,02/02/2025,Jersey City,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Cash,no
+5138,02/02/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,yes
+5139,02/02/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5140,02/02/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5141,02/03/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5142,02/03/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Mobile,no
+5143,02/03/2025,Jersey City,Coffee,Cold Brew,3,$4.95,$14.85,Card,yes
+5144,02/03/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Cash,no
+5145,02/03/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5146,02/04/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Cash,no
+5147,02/04/2025,Hoboken,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5148,02/04/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5149,02/04/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5150,02/04/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5151,02/05/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Cash,no
+5152,02/05/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Mobile,no
+5153,02/05/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Mobile,yes
+5154,02/05/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5155,02/06/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,yes
+5156,02/06/2025,Jersey City,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,yes
+5157,02/06/2025,Jersey City,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5158,02/07/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5159,02/07/2025,Newark,Pastries,Croissant,3,$3.80,$11.40,Card,no
+5160,02/07/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,yes
+5161,02/07/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5162,02/07/2025,Hoboken,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5163,02/08/2025,Hoboken,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5164,02/08/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5165,02/08/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,yes
+5166,02/08/2025,Hoboken,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,no
+5167,02/08/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,no
+5168,02/09/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Card,no
+5169,02/09/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5170,02/09/2025,Hoboken,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5171,02/09/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5172,02/10/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5173,02/10/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,yes
+5174,02/10/2025,Hoboken,Pastries,Blueberry Muffin,1,$3.40,$3.40,Cash,yes
+5175,02/10/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Card,yes
+5176,02/10/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,yes
+5177,02/11/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Card,no
+5178,02/11/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5179,02/12/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5180,02/12/2025,Hoboken,Pastries,Blueberry Muffin,1,$3.40,$3.40,Cash,yes
+5181,02/13/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5182,02/13/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5183,02/13/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,no
+5184,02/13/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5185,02/13/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,no
+5186,02/14/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5187,02/14/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5188,02/15/2025,Jersey City,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,yes
+5189,02/15/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5190,02/15/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5191,02/15/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,yes
+5192,02/15/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5193,02/16/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5194,02/16/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Card,yes
+5195,02/16/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Mobile,yes
+5196,02/16/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5197,02/17/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Mobile,yes
+5198,02/17/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,yes
+5199,02/17/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5200,02/17/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5201,02/18/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Mobile,no
+5202,02/18/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Mobile,yes
+5203,02/19/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Cash,no
+5204,02/19/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5205,02/20/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5206,02/20/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5207,02/20/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5208,02/20/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Card,yes
+5209,02/21/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5210,02/21/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5211,02/21/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5212,02/22/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,yes
+5213,02/22/2025,Hoboken,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,no
+5214,02/22/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5215,02/22/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Cash,no
+5216,02/23/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5217,02/23/2025,Hoboken,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5218,02/23/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Cash,no
+5219,02/23/2025,Newark,Tea,Green Tea,3,$3.10,$9.30,Mobile,yes
+5220,02/23/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Mobile,no
+5221,02/24/2025,Hoboken,Coffee,Latte,2,$4.75,$9.50,Cash,yes
+5222,02/24/2025,Hoboken,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Cash,no
+5223,02/25/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5224,02/25/2025,Jersey City,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5225,02/26/2025,Jersey City,Pastries,Croissant,3,$3.80,$11.40,Card,no
+5226,02/26/2025,Hoboken,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,yes
+5227,02/27/2025,Jersey City,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,yes
+5228,02/27/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5229,02/28/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5230,02/28/2025,Hoboken,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,yes
+5231,02/28/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5232,03/01/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5233,03/01/2025,Newark,Tea,Green Tea,3,$3.10,$9.30,Cash,yes
+5234,03/01/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5235,03/01/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Mobile,no
+5236,03/01/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Cash,no
+5237,03/02/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Mobile,yes
+5238,03/02/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5239,03/02/2025,Hoboken,Coffee,Latte,1,$4.75,$4.75,Card,yes
+5240,03/02/2025,Hoboken,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,no
+5241,03/02/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Cash,no
+5242,03/02/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5243,03/03/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,yes
+5244,03/03/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,no
+5245,03/04/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Cash,yes
+5246,03/04/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Cash,yes
+5247,03/04/2025,Jersey City,Coffee,Cold Brew,3,$4.95,$14.85,Cash,no
+5248,03/05/2025,Hoboken,Coffee,Latte,3,$4.75,$14.25,Card,no
+5249,03/05/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Mobile,no
+5250,03/06/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,yes
+5251,03/06/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5252,03/06/2025,Hoboken,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,no
+5253,03/07/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5254,03/07/2025,Jersey City,Coffee,Latte,3,$4.75,$14.25,Mobile,yes
+5255,03/07/2025,Hoboken,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5256,03/07/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5257,03/07/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5258,03/08/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Mobile,no
+5259,03/08/2025,Hoboken,Tea,Green Tea,3,$3.10,$9.30,Card,yes
+5260,03/08/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5261,03/08/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5262,03/08/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Cash,no
+5263,03/08/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Mobile,no
+5264,03/09/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5265,03/09/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Mobile,no
+5266,03/09/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5267,03/09/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5268,03/10/2025,Newark,Coffee,Latte,3,$4.75,$14.25,Card,yes
+5269,03/10/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Mobile,no
+5270,03/10/2025,Hoboken,Coffee,Espresso,3,$3.25,$9.75,Card,yes
+5271,03/11/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5272,03/11/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5273,03/11/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Cash,yes
+5274,03/12/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5275,03/12/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5276,03/12/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Mobile,no
+5277,03/12/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Mobile,no
+5278,03/13/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5279,03/13/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Cash,yes
+5280,03/14/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Mobile,yes
+5281,03/14/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5282,03/14/2025,Jersey City,Coffee,Espresso,3,$3.25,$9.75,Cash,no
+5283,03/15/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Cash,no
+5284,03/15/2025,Hoboken,Coffee,Espresso,2,$3.25,$6.50,Card,no
+5285,03/15/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5286,03/15/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Cash,yes
+5287,03/16/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5288,03/16/2025,Jersey City,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5289,03/16/2025,Jersey City,Sandwiches,Turkey Club,3,$9.25,$27.75,Mobile,yes
+5290,03/16/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5291,03/17/2025,Hoboken,Tea,Green Tea,3,$3.10,$9.30,Mobile,yes
+5292,03/17/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,no
+5293,03/17/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5294,03/17/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5295,03/18/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Cash,yes
+5296,03/18/2025,Hoboken,Coffee,Espresso,3,$3.25,$9.75,Card,yes
+5297,03/18/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Cash,no
+5298,03/19/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5299,03/19/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Cash,yes
+5300,03/19/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Mobile,no
+5301,03/19/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Mobile,no
+5302,03/19/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Cash,yes
+5303,03/20/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5304,03/20/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Mobile,no
+5305,03/21/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Cash,no
+5306,03/21/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5307,03/21/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Mobile,no
+5308,03/22/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5309,03/22/2025,Hoboken,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5310,03/22/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5311,03/22/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5312,03/22/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Cash,no
+5313,03/23/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5314,03/23/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,no
+5315,03/23/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5316,03/23/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5317,03/23/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Cash,no
+5318,03/23/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Cash,no
+5319,03/24/2025,Newark,Tea,Green Tea,3,$3.10,$9.30,Card,no
+5320,03/24/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5321,03/24/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5322,03/25/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Cash,yes
+5323,03/25/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5324,03/26/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5325,03/26/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Mobile,yes
+5326,03/26/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5327,03/26/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5328,03/27/2025,Hoboken,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,no
+5329,03/27/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Cash,no
+5330,03/28/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5331,03/28/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Cash,no
+5332,03/29/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Mobile,no
+5333,03/29/2025,Hoboken,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5334,03/29/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Cash,no
+5335,03/29/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5336,03/29/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Card,no
+5337,03/30/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,yes
+5338,03/30/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5339,03/30/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Mobile,no
+5340,03/30/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Cash,yes
+5341,03/31/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5342,03/31/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5343,04/01/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5344,04/01/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Mobile,no
+5345,04/01/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,yes
+5346,04/01/2025,Hoboken,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5347,04/01/2025,Hoboken,Coffee,Latte,2,$4.75,$9.50,Mobile,no
+5348,04/02/2025,Newark,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,no
+5349,04/02/2025,Jersey City,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,no
+5350,04/02/2025,Jersey City,Coffee,Latte,2,$4.75,$9.50,Card,no
+5351,04/03/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Card,yes
+5352,04/03/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Mobile,no
+5353,04/03/2025,Jersey City,Coffee,Latte,2,$4.75,$9.50,Card,no
+5354,04/04/2025,Hoboken,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Cash,yes
+5355,04/04/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5356,04/04/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Cash,yes
+5357,04/04/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Card,yes
+5358,04/04/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5359,04/05/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Cash,no
+5360,04/05/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5361,04/05/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Cash,no
+5362,04/05/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Card,yes
+5363,04/06/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Mobile,yes
+5364,04/06/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5365,04/06/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5366,04/06/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5367,04/07/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Cash,no
+5368,04/07/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5369,04/07/2025,Hoboken,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5370,04/07/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5371,04/07/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5372,04/08/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Cash,yes
+5373,04/08/2025,Hoboken,Coffee,Latte,1,$4.75,$4.75,Mobile,yes
+5374,04/08/2025,Jersey City,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Cash,yes
+5375,04/08/2025,Jersey City,Coffee,Espresso,2,$3.25,$6.50,Cash,yes
+5376,04/09/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Cash,no
+5377,04/09/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5378,04/09/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5379,04/10/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5380,04/10/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Mobile,yes
+5381,04/10/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5382,04/11/2025,Hoboken,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,yes
+5383,04/11/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5384,04/11/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5385,04/11/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,yes
+5386,04/12/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5387,04/12/2025,Hoboken,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,yes
+5388,04/12/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5389,04/12/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5390,04/12/2025,Hoboken,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5391,04/12/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5392,04/12/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Mobile,no
+5393,04/13/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5394,04/13/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5395,04/13/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Cash,yes
+5396,04/13/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5397,04/13/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5398,04/13/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5399,04/13/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5400,04/14/2025,Hoboken,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5401,04/14/2025,Hoboken,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5402,04/15/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5403,04/15/2025,Hoboken,Coffee,Espresso,2,$3.25,$6.50,Card,no
+5404,04/15/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5405,04/16/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Card,no
+5406,04/16/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5407,04/17/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5408,04/17/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Cash,yes
+5409,04/17/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5410,04/17/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5411,04/18/2025,Hoboken,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5412,04/18/2025,Newark,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5413,04/18/2025,Hoboken,Coffee,Latte,2,$4.75,$9.50,Card,no
+5414,04/18/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Mobile,yes
+5415,04/18/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Cash,yes
+5416,04/19/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5417,04/19/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5418,04/19/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5419,04/19/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,yes
+5420,04/19/2025,Hoboken,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5421,04/20/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Cash,yes
+5422,04/20/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,yes
+5423,04/20/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5424,04/20/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5425,04/20/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5426,04/20/2025,Hoboken,Pastries,Croissant,3,$3.80,$11.40,Mobile,no
+5427,04/21/2025,Hoboken,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5428,04/21/2025,Hoboken,Coffee,Latte,2,$4.75,$9.50,Card,yes
+5429,04/22/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,yes
+5430,04/22/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,yes
+5431,04/23/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5432,04/23/2025,Newark,Coffee,Espresso,3,$3.25,$9.75,Card,yes
+5433,04/23/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,yes
+5434,04/23/2025,Hoboken,Coffee,Espresso,2,$3.25,$6.50,Mobile,no
+5435,04/23/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Cash,no
+5436,04/24/2025,Newark,Coffee,Latte,3,$4.75,$14.25,Cash,no
+5437,04/24/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5438,04/24/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5439,04/25/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Mobile,yes
+5440,04/25/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5441,04/25/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,yes
+5442,04/25/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5443,04/26/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Mobile,yes
+5444,04/26/2025,Jersey City,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5445,04/26/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Cash,yes
+5446,04/26/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5447,04/26/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Mobile,no
+5448,04/26/2025,Jersey City,Coffee,Espresso,2,$3.25,$6.50,Card,no
+5449,04/26/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,no
+5450,04/27/2025,Newark,Tea,Chai Latte,3,$4.50,$13.50,Mobile,yes
+5451,04/27/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5452,04/27/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Cash,no
+5453,04/27/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,yes
+5454,04/27/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Mobile,no
+5455,04/27/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,yes
+5456,04/28/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Card,yes
+5457,04/28/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5458,04/28/2025,Hoboken,Coffee,Espresso,2,$3.25,$6.50,Cash,no
+5459,04/29/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5460,04/29/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,yes
+5461,04/29/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5462,04/29/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,yes
+5463,04/29/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5464,04/30/2025,Hoboken,Sandwiches,Turkey Club,2,$9.25,$18.50,Mobile,yes
+5465,04/30/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Cash,no
+5466,05/01/2025,Newark,Tea,Green Tea,3,$3.10,$9.30,Card,no
+5467,05/01/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,yes
+5468,05/01/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5469,05/01/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Mobile,yes
+5470,05/01/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Mobile,no
+5471,05/02/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Card,yes
+5472,05/02/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5473,05/02/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Cash,no
+5474,05/02/2025,Jersey City,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Cash,no
+5475,05/03/2025,Newark,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,no
+5476,05/03/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5477,05/03/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5478,05/03/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Mobile,no
+5479,05/04/2025,Hoboken,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,no
+5480,05/04/2025,Hoboken,Pastries,Croissant,1,$3.80,$3.80,Mobile,yes
+5481,05/04/2025,Newark,Tea,Green Tea,3,$3.10,$9.30,Mobile,no
+5482,05/04/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5483,05/04/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Cash,yes
+5484,05/04/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Mobile,no
+5485,05/05/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5486,05/05/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,no
+5487,05/06/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Mobile,no
+5488,05/06/2025,Hoboken,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Mobile,yes
+5489,05/07/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,yes
+5490,05/07/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Mobile,no
+5491,05/08/2025,Hoboken,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5492,05/08/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5493,05/08/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5494,05/08/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,no
+5495,05/08/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5496,05/09/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5497,05/09/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,yes
+5498,05/10/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Cash,no
+5499,05/10/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Mobile,yes
+5500,05/10/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Cash,yes
+5501,05/10/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5502,05/10/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,yes
+5503,05/10/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Card,no
+5504,05/10/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Cash,yes
+5505,05/11/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5506,05/11/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,yes
+5507,05/11/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5508,05/11/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5509,05/11/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Mobile,yes
+5510,05/11/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Cash,no
+5511,05/12/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5512,05/12/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5513,05/12/2025,Jersey City,Coffee,Espresso,3,$3.25,$9.75,Mobile,no
+5514,05/12/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Mobile,yes
+5515,05/13/2025,Newark,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5516,05/13/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,yes
+5517,05/14/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,yes
+5518,05/14/2025,Hoboken,Tea,Green Tea,1,$3.10,$3.10,Cash,yes
+5519,05/14/2025,Jersey City,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5520,05/14/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5521,05/15/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5522,05/15/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5523,05/16/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Card,no
+5524,05/16/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5525,05/16/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Mobile,no
+5526,05/17/2025,Jersey City,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5527,05/17/2025,Newark,Coffee,Espresso,3,$3.25,$9.75,Card,no
+5528,05/17/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5529,05/17/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5530,05/17/2025,Jersey City,Coffee,Espresso,2,$3.25,$6.50,Cash,no
+5531,05/17/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5532,05/18/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5533,05/18/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5534,05/18/2025,Hoboken,Tea,Chai Latte,1,$4.50,$4.50,Mobile,yes
+5535,05/18/2025,Hoboken,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5536,05/18/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5537,05/18/2025,Newark,Tea,Chai Latte,3,$4.50,$13.50,Card,no
+5538,05/18/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5539,05/19/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Card,yes
+5540,05/19/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5541,05/19/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,no
+5542,05/19/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Cash,no
+5543,05/19/2025,Newark,Coffee,Espresso,3,$3.25,$9.75,Card,no
+5544,05/20/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5545,05/20/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5546,05/21/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Card,yes
+5547,05/21/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5548,05/21/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,no
+5549,05/21/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5550,05/22/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Card,no
+5551,05/22/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5552,05/23/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5553,05/23/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5554,05/23/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Card,yes
+5555,05/24/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,yes
+5556,05/24/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Cash,no
+5557,05/24/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5558,05/24/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5559,05/24/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Cash,yes
+5560,05/24/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Card,no
+5561,05/25/2025,Hoboken,Coffee,Latte,2,$4.75,$9.50,Mobile,no
+5562,05/25/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5563,05/25/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5564,05/25/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Cash,no
+5565,05/26/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Mobile,yes
+5566,05/26/2025,Hoboken,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5567,05/26/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5568,05/26/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Mobile,no
+5569,05/27/2025,Jersey City,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,no
+5570,05/27/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,yes
+5571,05/27/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Mobile,no
+5572,05/27/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5573,05/28/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5574,05/28/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5575,05/28/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Cash,yes
+5576,05/28/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5577,05/28/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Cash,no
+5578,05/29/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5579,05/29/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Cash,no
+5580,05/29/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,yes
+5581,05/29/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5582,05/29/2025,Jersey City,Coffee,Latte,3,$4.75,$14.25,Card,no
+5583,05/30/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5584,05/30/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,yes
+5585,05/31/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5586,05/31/2025,Jersey City,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5587,05/31/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5588,05/31/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Card,yes
+5589,05/31/2025,Newark,Tea,Chai Latte,3,$4.50,$13.50,Mobile,no
+5590,05/31/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Card,yes
+5591,06/01/2025,Jersey City,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,no
+5592,06/01/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5593,06/01/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5594,06/01/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Mobile,no
+5595,06/01/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5596,06/01/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5597,06/02/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Card,yes
+5598,06/02/2025,Newark,Pastries,Croissant,3,$3.80,$11.40,Mobile,no
+5599,06/02/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Mobile,no
+5600,06/02/2025,Newark,Tea,Chai Latte,1,$4.50,$4.50,Mobile,yes
+5601,06/03/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Card,no
+5602,06/03/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Mobile,no
+5603,06/03/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Mobile,no
+5604,06/04/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5605,06/04/2025,Hoboken,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5606,06/05/2025,Newark,Pastries,Croissant,3,$3.80,$11.40,Card,no
+5607,06/05/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,no
+5608,06/05/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Card,no
+5609,06/05/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5610,06/06/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5611,06/06/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5612,06/06/2025,Jersey City,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,yes
+5613,06/06/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Mobile,yes
+5614,06/06/2025,Hoboken,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,no
+5615,06/07/2025,Newark,Coffee,Espresso,2,$3.25,$6.50,Card,yes
+5616,06/07/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5617,06/07/2025,Newark,Tea,Chai Latte,3,$4.50,$13.50,Card,no
+5618,06/07/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Mobile,no
+5619,06/07/2025,Jersey City,Tea,Chai Latte,1,$4.50,$4.50,Card,no
+5620,06/07/2025,Hoboken,Coffee,Espresso,1,$3.25,$3.25,Mobile,yes
+5621,06/07/2025,Newark,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,no
+5622,06/08/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5623,06/08/2025,Newark,Coffee,Latte,3,$4.75,$14.25,Mobile,no
+5624,06/08/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Cash,no
+5625,06/08/2025,Jersey City,Coffee,Espresso,3,$3.25,$9.75,Cash,no
+5626,06/09/2025,Hoboken,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5627,06/09/2025,Hoboken,Merchandise,Coffee Beans 1lb,3,$16.00,$48.00,Card,no
+5628,06/09/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Card,yes
+5629,06/09/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5630,06/09/2025,Jersey City,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Mobile,yes
+5631,06/10/2025,Jersey City,Tea,Chai Latte,3,$4.50,$13.50,Cash,no
+5632,06/10/2025,Jersey City,Tea,Green Tea,3,$3.10,$9.30,Cash,no
+5633,06/10/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Card,yes
+5634,06/10/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Card,yes
+5635,06/11/2025,Hoboken,Pastries,Blueberry Muffin,1,$3.40,$3.40,Mobile,yes
+5636,06/11/2025,Jersey City,Coffee,Latte,2,$4.75,$9.50,Mobile,no
+5637,06/11/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5638,06/12/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5639,06/12/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5640,06/12/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,yes
+5641,06/13/2025,Hoboken,Coffee,Espresso,3,$3.25,$9.75,Card,yes
+5642,06/13/2025,Newark,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Cash,no
+5643,06/14/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Cash,yes
+5644,06/14/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Cash,no
+5645,06/14/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Mobile,no
+5646,06/14/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5647,06/14/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5648,06/15/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,no
+5649,06/15/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5650,06/15/2025,Jersey City,Pastries,Croissant,1,$3.80,$3.80,Cash,yes
+5651,06/15/2025,Jersey City,Coffee,Cold Brew,1,$4.95,$4.95,Card,yes
+5652,06/15/2025,Hoboken,Coffee,Latte,1,$4.75,$4.75,Card,no
+5653,06/16/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Cash,yes
+5654,06/16/2025,Hoboken,Pastries,Croissant,3,$3.80,$11.40,Cash,no
+5655,06/16/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Card,yes
+5656,06/16/2025,Newark,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Cash,no
+5657,06/17/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,yes
+5658,06/17/2025,Jersey City,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,yes
+5659,06/18/2025,Hoboken,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Mobile,no
+5660,06/18/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5661,06/18/2025,Newark,Tea,Chai Latte,3,$4.50,$13.50,Card,yes
+5662,06/19/2025,Newark,Coffee,Espresso,1,$3.25,$3.25,Card,no
+5663,06/19/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,no
+5664,06/19/2025,Newark,Sandwiches,Turkey Club,2,$9.25,$18.50,Card,no
+5665,06/19/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Mobile,no
+5666,06/20/2025,Hoboken,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,no
+5667,06/20/2025,Jersey City,Coffee,Latte,1,$4.75,$4.75,Card,no
+5668,06/20/2025,Hoboken,Pastries,Blueberry Muffin,1,$3.40,$3.40,Card,yes
+5669,06/21/2025,Jersey City,Coffee,Latte,2,$4.75,$9.50,Card,no
+5670,06/21/2025,Jersey City,Sandwiches,Turkey Club,2,$9.25,$18.50,Cash,no
+5671,06/21/2025,Jersey City,Coffee,Latte,2,$4.75,$9.50,Cash,no
+5672,06/21/2025,Hoboken,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Card,no
+5673,06/22/2025,Newark,Pastries,Croissant,3,$3.80,$11.40,Mobile,yes
+5674,06/22/2025,Jersey City,Pastries,Croissant,1,$3.80,$3.80,Mobile,no
+5675,06/22/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Cash,no
+5676,06/22/2025,Jersey City,Pastries,Croissant,2,$3.80,$7.60,Mobile,yes
+5677,06/22/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Mobile,no
+5678,06/22/2025,Newark,Tea,Chai Latte,2,$4.50,$9.00,Card,yes
+5679,06/22/2025,Hoboken,Coffee,Cold Brew,1,$4.95,$4.95,Cash,yes
+5680,06/23/2025,Newark,Pastries,Croissant,2,$3.80,$7.60,Cash,yes
+5681,06/23/2025,Newark,Coffee,Cold Brew,3,$4.95,$14.85,Card,no
+5682,06/24/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Cash,yes
+5683,06/24/2025,Newark,Sandwiches,Turkey Club,3,$9.25,$27.75,Cash,no
+5684,06/24/2025,Newark,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5685,06/24/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,no
+5686,06/25/2025,Jersey City,Tea,Green Tea,1,$3.10,$3.10,Card,no
+5687,06/25/2025,Newark,Coffee,Latte,2,$4.75,$9.50,Mobile,yes
+5688,06/25/2025,Newark,Pastries,Croissant,1,$3.80,$3.80,Cash,yes
+5689,06/25/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5690,06/25/2025,Jersey City,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5691,06/26/2025,Jersey City,Pastries,Croissant,1,$3.80,$3.80,Card,no
+5692,06/26/2025,Jersey City,Pastries,Blueberry Muffin,3,$3.40,$10.20,Card,no
+5693,06/26/2025,Newark,Pastries,Blueberry Muffin,2,$3.40,$6.80,Mobile,yes
+5694,06/26/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5695,06/26/2025,Jersey City,Coffee,Espresso,1,$3.25,$3.25,Cash,no
+5696,06/27/2025,Jersey City,Sandwiches,Turkey Club,3,$9.25,$27.75,Card,yes
+5697,06/27/2025,Hoboken,Merchandise,Coffee Beans 1lb,2,$16.00,$32.00,Cash,no
+5698,06/27/2025,Hoboken,Sandwiches,Turkey Club,1,$9.25,$9.25,Cash,no
+5699,06/27/2025,Jersey City,Coffee,Cold Brew,2,$4.95,$9.90,Card,no
+5700,06/27/2025,Jersey City,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5701,06/28/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no
+5702,06/28/2025,Newark,Coffee,Latte,1,$4.75,$4.75,Card,no
+5703,06/28/2025,Newark,Coffee,Latte,3,$4.75,$14.25,Card,no
+5704,06/28/2025,Jersey City,Coffee,Latte,2,$4.75,$9.50,Cash,no
+5705,06/28/2025,Hoboken,Coffee,Cold Brew,2,$4.95,$9.90,Card,yes
+5706,06/28/2025,Hoboken,Tea,Chai Latte,2,$4.50,$9.00,Card,no
+5707,06/28/2025,Newark,Tea,Green Tea,2,$3.10,$6.20,Card,no
+5708,06/29/2025,Jersey City,Sandwiches,Veggie Wrap,2,$8.50,$17.00,Cash,no
+5709,06/29/2025,Newark,Tea,Green Tea,1,$3.10,$3.10,Cash,no
+5710,06/29/2025,Newark,Sandwiches,Veggie Wrap,1,$8.50,$8.50,Card,yes
+5711,06/29/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Cash,no
+5712,06/29/2025,Newark,Merchandise,Coffee Beans 1lb,1,$16.00,$16.00,Card,yes
+5713,06/29/2025,Newark,Sandwiches,Veggie Wrap,3,$8.50,$25.50,Card,yes
+5714,06/30/2025,Hoboken,Pastries,Blueberry Muffin,2,$3.40,$6.80,Card,yes
+5715,06/30/2025,Newark,Sandwiches,Turkey Club,1,$9.25,$9.25,Card,no

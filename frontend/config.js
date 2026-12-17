@@ -1,0 +1,1 @@
+window.ASKYOURDATA_API = "";

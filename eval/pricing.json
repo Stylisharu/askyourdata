@@ -1,0 +1,19 @@
+{
+  "_note": "List prices in USD for us-east-1. VERIFY against the AWS pricing pages and your model's price page before reporting; prices change. Free tier is ignored.",
+  "llm_input_per_mtok": 0.0,
+  "llm_output_per_mtok": 0.0,
+  "lambda_per_million_requests": 0.20,
+  "lambda_per_gb_second": 0.0000166667,
+  "lambda_memory_gb": 0.5,
+  "http_api_per_million_requests": 1.00,
+  "rds_instance_per_hour": 0.016,
+  "rds_instance_class": "db.t4g.micro, Single-AZ, PostgreSQL",
+  "rds_storage_gb": 20,
+  "rds_storage_per_gb_month": 0.115,
+  "vpc_endpoint_per_az_hour": 0.01,
+  "vpc_endpoint_azs": 2,
+  "vpc_endpoint_per_gb": 0.01,
+  "kb_transferred_per_question": 40,
+  "s3_and_cloudwatch_per_month": 0.50,
+  "hours_per_month": 730
+}

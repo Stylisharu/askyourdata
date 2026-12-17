@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+build/
+.aws-sam/
+samconfig.toml
+aws_upload/
+*.tar
+*.tar.xz*
+data/olist/
+data/bird/
